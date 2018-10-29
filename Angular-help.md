@@ -23,3 +23,18 @@ import { EmployeeDetailsDirective } from './employee-details.component';
 
 
 
+More to come
+    appShell
+    application
+    class
+    component
+    directive
+    enum
+    guard
+    interface
+    library
+    module
+    pipe
+    service
+    serviceWorker
+    universal
